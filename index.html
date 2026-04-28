@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumah Makan Dadakan Sunda | Lezat, Cepat, & Terjangkau</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1541544741938-0af808871cc0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .pattern-bg {
+            background-color: #fdf8f1;
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+        }
+        .accent-color { color: #d97706; }
+        .bg-accent { background-color: #d97706; }
+        .btn-hover:hover { background-color: #b45309; transition: 0.3s; }
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold accent-color">RM Dadakan Sunda</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-amber-600 transition">Beranda</a>
+                <a href="#menu" class="hover:text-amber-600 transition">Menu</a>
+                <a href="#about" class="hover:text-amber-600 transition">Tentang Kami</a>
+                <a href="#location" class="hover:text-amber-600 transition">Lokasi</a>
+            </div>
+            <a href="https://maps.app.goo.gl/oZNKcMUaZiY88toK9" target="_blank" class="bg-accent text-white px-6 py-2 rounded-full font-semibold btn-hover">Pesan Sekarang</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl md:text-7xl mb-6">Cita Rasa Otentik Tatar Sunda</h1>
+            <p class="text-lg md:text-xl mb-8 opacity-90">Nikmati hidangan khas Sunda yang disajikan segar dan hangat. Lezat, cepat, dan pas di kantong.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#menu" class="bg-accent text-white px-8 py-3 rounded-md text-lg font-semibold btn-hover">Lihat Menu</a>
+                <a href="#location" class="bg-white text-gray-900 px-8 py-3 rounded-md text-lg font-semibold hover:bg-gray-100 transition">Kunjungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12 text-center">
+            <div>
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-leaf accent-color text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Bahan Segar</h3>
+                <p class="text-gray-600">Kami menggunakan bahan-bahan lokal pilihan untuk menjamin kualitas rasa.</p>
+            </div>
+            <div>
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-bolt accent-color text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Penyajian Cepat</h3>
+                <p class="text-gray-600">Sesuai nama kami, hidangan disiapkan dengan cepat tanpa mengurangi kualitas.</p>
+            </div>
+            <div>
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-wallet accent-color text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Harga Bersahabat</h3>
+                <p class="text-gray-600">Nikmati kemewahan rasa tradisional dengan harga yang sangat terjangkau.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Menu -->
+    <section id="menu" class="py-20 pattern-bg">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Menu Terpopuler</h2>
+                <div class="w-24 h-1 bg-accent mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Menu 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Nasi Liwet" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Nasi Liwet Spesial</h3>
+                        <p class="text-gray-600 mb-4">Nasi gurih khas Sunda dengan topping teri, petai, dan rempah pilihan.</p>
+                        <span class="text-accent font-bold text-xl">Rp 35.000</span>
+                    </div>
+                </div>
+                <!-- Menu 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gurame Bakar" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Gurame Bakar Dadakan</h3>
+                        <p class="text-gray-600 mb-4">Ikan gurame segar yang dibakar dengan bumbu rahasia meresap hingga ke tulang.</p>
+                        <span class="text-accent font-bold text-xl">Rp 45.000</span>
+                    </div>
+                </div>
+                <!-- Menu 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1606471191009-63994c53433b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ayam Bekakak" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Ayam Bakar Bekakak</h3>
+                        <p class="text-gray-600 mb-4">Ayam utuh yang dibakar empuk dengan cita rasa manis pedas yang pas.</p>
+                        <span class="text-accent font-bold text-xl">Rp 40.000</span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <p class="text-gray-600 italic mb-4">Tersedia juga: Iga Bakar, Aneka Sambal Dadak, Cah Kangkung, dan berbagai Jus Segar.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Restoran Kami" class="rounded-2xl shadow-2xl">
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-4xl font-bold mb-6">Kenapa Harus RM Dadakan Sunda?</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    Berlokasi strategis tepat di depan pintu keluar Tol Soroja, kami menghadirkan pengalaman makan Sunda yang sesungguhnya. Dengan konsep "Dadakan", kami memastikan setiap hidangan yang sampai ke meja Anda adalah hidangan yang baru saja dimasak.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-check-circle accent-color"></i>
+                        <span>Area Lesehan yang Nyaman & Luas</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-check-circle accent-color"></i>
+                        <span>Parkir Luas & Lokasi Sangat Mudah Dijangkau</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-check-circle accent-color"></i>
+                        <span>Pelayanan Ramah & Suasana Kekeluargaan</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="location" class="py-20 pattern-bg">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-12">
+                    <h2 class="text-3xl font-bold mb-8">Kunjungi Kami</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-map-marker-alt accent-color mt-1"></i>
+                            <p>Jl. Tol Soroja, Parungserab, Kec. Soreang, Kabupaten Bandung, Jawa Barat 40921</p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-clock accent-color"></i>
+                            <p>Buka Setiap Hari: 09:00 - 21:30 WIB</p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-star accent-color"></i>
+                            <p>Rating 4.5/5 dari 1,500+ Pelanggan</p>
+                        </div>
+                    </div>
+                    <div class="mt-10">
+                        <a href="https://maps.app.goo.gl/oZNKcMUaZiY88toK9" target="_blank" class="inline-block bg-accent text-white px-8 py-3 rounded-lg font-bold btn-hover">
+                            Buka di Google Maps
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 h-96 md:h-auto">
+                    <!-- Google Maps Embed -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m12!1m3!1d3960.0!2d107.5314569!3d-7.0132796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68ef9510ae5f8b%3A0xd6ea74660866b9d2!2sRumah%20Makan%20Dadakan%20Sunda!5e0!3m2!1sid!2sid!4v1714290000000!5m2!1sid!2sid" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl font-bold accent-color mb-6">Rumah Makan Dadakan Sunda</h2>
+            <p class="opacity-60 mb-8 max-w-xl mx-auto">Maju bersama melestarikan kuliner nusantara dengan kualitas dan pelayanan terbaik.</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="text-2xl hover:text-amber-500 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-2xl hover:text-amber-500 transition"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-2xl hover:text-amber-500 transition"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-sm opacity-50">
+                &copy; 2026 Rumah Makan Dadakan Sunda. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
